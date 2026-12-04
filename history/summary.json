@@ -1,8 +1,26 @@
 [
   {
-    "name": "Application Services",
+    "name": "Website",
     "url": "https://www.cybermonic.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.cybermonic.com.ico",
+    "slug": "website",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 1158,
+    "timeDay": 1158,
+    "timeWeek": 1158,
+    "timeMonth": 1158,
+    "timeYear": 1158,
+    "dailyMinutesDown": {}
+  },
+  {
+    "name": "Application Services",
+    "url": "https://prodhealthstatus.blob.core.windows.net/public-status/status.json",
+    "icon": "https://icons.duckduckgo.com/ip3/prodhealthstatus.blob.core.windows.net.ico",
     "slug": "application-services",
     "status": "up",
     "uptime": "100.00%",
@@ -10,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1108,
-    "timeDay": 1340,
-    "timeWeek": 995,
-    "timeMonth": 1108,
-    "timeYear": 1108,
+    "time": 1040,
+    "timeDay": 711,
+    "timeWeek": 881,
+    "timeMonth": 1040,
+    "timeYear": 1040,
     "dailyMinutesDown": {}
   }
 ]
