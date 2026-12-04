@@ -1,7 +1,7 @@
-url: https://www.cybermonic.com
+url: https://prodhealthstatus.blob.core.windows.net/public-status/status.json
 status: up
 code: 200
-responseTime: 1340
-lastUpdated: 2026-12-03T23:14:40.035Z
+responseTime: 82
+lastUpdated: 2026-12-04T19:16:17.111Z
 startTime: 2026-11-24T18:42:43.804Z
 generator: Upptime <https://github.com/upptime/upptime>
