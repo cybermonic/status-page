@@ -22,17 +22,19 @@
     "url": "https://prodhealthstatus.blob.core.windows.net/public-status/status.json",
     "icon": "https://icons.duckduckgo.com/ip3/prodhealthstatus.blob.core.windows.net.ico",
     "slug": "application-services",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 838,
-    "timeDay": 270,
-    "timeWeek": 480,
-    "timeMonth": 838,
-    "timeYear": 838,
-    "dailyMinutesDown": {}
+    "time": 800,
+    "timeDay": 155,
+    "timeWeek": 431,
+    "timeMonth": 800,
+    "timeYear": 800,
+    "dailyMinutesDown": {
+      "2026-12-09": 0
+    }
   }
 ]
