@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1032,
-    "timeDay": 1040,
-    "timeWeek": 1032,
-    "timeMonth": 1032,
-    "timeYear": 1032,
+    "time": 1062,
+    "timeDay": 1240,
+    "timeWeek": 1062,
+    "timeMonth": 1062,
+    "timeYear": 1062,
     "dailyMinutesDown": {}
   },
   {
@@ -23,18 +23,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/prodhealthstatus.blob.core.windows.net.ico",
     "slug": "application-services",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 800,
-    "timeDay": 155,
-    "timeWeek": 431,
-    "timeMonth": 800,
-    "timeYear": 800,
+    "uptime": "97.82%",
+    "uptimeDay": "66.78%",
+    "uptimeWeek": "95.25%",
+    "uptimeMonth": "97.82%",
+    "uptimeYear": "97.82%",
+    "time": 765,
+    "timeDay": 38,
+    "timeWeek": 294,
+    "timeMonth": 765,
+    "timeYear": 765,
     "dailyMinutesDown": {
-      "2026-12-09": 0
+      "2026-12-10": 16,
+      "2026-12-09": 463
     }
   }
 ]
