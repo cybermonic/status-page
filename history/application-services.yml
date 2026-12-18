@@ -1,7 +1,7 @@
 url: https://prodhealthstatus.blob.core.windows.net/public-status/status.json
 status: down
 code: 200
-responseTime: 23
-lastUpdated: 2026-12-17T23:09:27.611Z
+responseTime: 98
+lastUpdated: 2026-12-18T23:08:37.315Z
 startTime: 2026-11-24T18:42:43.804Z
 generator: Upptime <https://github.com/upptime/upptime>
