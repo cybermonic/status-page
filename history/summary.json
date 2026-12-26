@@ -4,9 +4,9 @@
     "url": "https://www.cybermonic.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.cybermonic.com.ico",
     "slug": "website",
-    "status": "up",
+    "status": "down",
     "uptime": "99.94%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.94%",
     "uptimeYear": "99.94%",
@@ -16,7 +16,8 @@
     "timeMonth": 2120,
     "timeYear": 2120,
     "dailyMinutesDown": {
-      "2026-12-13": 18
+      "2026-12-13": 18,
+      "2026-12-26": 0
     }
   },
   {
@@ -25,18 +26,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/prodhealthstatus.blob.core.windows.net.ico",
     "slug": "application-services",
     "status": "down",
-    "uptime": "47.71%",
+    "uptime": "47.14%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "46.32%",
-    "uptimeYear": "47.71%",
+    "uptimeMonth": "45.07%",
+    "uptimeYear": "47.14%",
     "time": 506,
     "timeDay": 60,
     "timeWeek": 118,
     "timeMonth": 369,
     "timeYear": 506,
     "dailyMinutesDown": {
-      "2026-12-26": 12,
+      "2026-12-26": 559,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
